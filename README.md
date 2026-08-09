@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Gesture Controlled Car (Wi-Fi Enabled)
 
 ## Project Architecture
@@ -75,3 +76,4 @@ python main.py
 1. Upload `hardware/esp32_wifi_car.ino` to the ESP32 using the Arduino IDE.
 2. The ESP32 creates a Wi-Fi network named **`GestureCar_WiFi`** (Password: `12345678`).
 3. Connect your PC Wi-Fi to **`GestureCar_WiFi`** and run `python main.py` on your PC.
+=======
